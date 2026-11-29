@@ -1,0 +1,33 @@
+# Nmap 7.98 scan initiated Sun Nov 29 18:21:40 2026 as: nmap -sS -sV -sC -O -p- -oN /home/zani/nmap-target-linux-baseline.txt 10.10.50.20
+Nmap scan report for 10.10.50.20
+Host is up (0.00042s latency).
+Not shown: 65533 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 37:95:25:c4:ac:77:75:3c:78:b8:ff:e1:32:b0:67:0e (ECDSA)
+|_  256 31:85:d5:6e:ec:f9:58:9e:72:d0:a3:a3:27:c6:94:32 (ED25519)
+80/tcp open  http    Apache httpd 2.4.58 ((Ubuntu))
+|_http-title: Apache2 Ubuntu Default Page: It works
+|_http-server-header: Apache/2.4.58 (Ubuntu)
+MAC Address: 52:54:00:F5:A5:51 (QEMU virtual NIC)
+No exact OS matches for host (If you know what OS is running on it, see https://nmap.org/submit/ ).
+TCP/IP fingerprint:
+OS:SCAN(V=7.98%E=4%D=11/29%OT=22%CT=1%CU=30230%PV=Y%DS=1%DC=D%G=Y%M=525400%
+OS:TM=6B0C5F37%P=x86_64-pc-linux-gnu)SEQ(SP=100%GCD=1%ISR=103%TI=Z%CI=Z%II=
+OS:I%TS=21)SEQ(SP=102%GCD=1%ISR=10E%TI=Z%CI=Z%TS=21)SEQ(SP=105%GCD=1%ISR=10
+OS:B%TI=Z%CI=Z%II=I%TS=21)SEQ(SP=107%GCD=1%ISR=10C%TI=Z%CI=Z%II=I%TS=22)OPS
+OS:(O1=M5B4ST11NW7%O2=M5B4ST11NW7%O3=M5B4NNT11NW7%O4=M5B4ST11NW7%O5=M5B4ST1
+OS:1NW7%O6=M5B4ST11)WIN(W1=FE88%W2=FE88%W3=FE88%W4=FE88%W5=FE88%W6=FE88)ECN
+OS:(R=Y%DF=Y%T=40%W=FAF0%O=M5B4NNSNW7%CC=Y%Q=)T1(R=Y%DF=Y%T=40%S=O%A=S+%F=A
+OS:S%RD=0%Q=)T2(R=N)T3(R=N)T4(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T5(R
+OS:=Y%DF=Y%T=40%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)T6(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F
+OS:=R%O=%RD=0%Q=)T7(R=Y%DF=Y%T=40%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)U1(R=Y%DF=N%
+OS:T=40%IPL=164%UN=0%RIPL=G%RID=G%RIPCK=G%RUCK=G%RUD=G)IE(R=Y%DFI=N%T=40%CD
+OS:=S)
+
+Network Distance: 1 hop
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Nov 29 18:21:59 2026 -- 1 IP address (1 host up) scanned in 18.66 seconds
