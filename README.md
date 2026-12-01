@@ -11,3 +11,4 @@ End-to-end virtualized cybersecurity laboratory built on **Parrot OS 7** (KVM/QE
 ## Completed Labs
 1. **[Lab 01: Network Traffic Baseline, Active Reconnaissance & Linux Hardening](./01-recon-hardening-target-linux/README.md)** — Wireshark L2/L7 packet analysis, full TCP SYS/version enumeration with Nmap, Apache banner hardening, and UFW stateful firewall enforcement.
 2. **[Lab 02: SIEM Telemetry, SSH Brute-Force Detection & Automated Active Response (SOAR)](./02-siem-detection-active-response/README.md)** — Wazuh `414.11` deployment, MITRE ATT&CK `T1110` SSH brute-force correlation (Rule `5763`, Level 10), and real-time `firewall-drop` containment (Rule `651`).
+3. **[Lab 03: File Integrity Monitoring (FIM) & Web Application Attack Detection](./03-fim-web-attack-detection/README.md)** — Inotify real-time FIM (Rules `550`, `553`) and Apache2 log correlation for SQL injection & path traversal (Rules `31104`, `31106`).
