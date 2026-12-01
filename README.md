@@ -1,6 +1,6 @@
 # Cybersecurity & SOC Engineering Homelab Portfolio
 
-End-to-end virtualized cybersecurity laboratory built on **Parrot OS 7** (KVM/QEMU) focusing on network traffic analysis, vulnerability reconnaissance, Linux server hardening, SIEM detection engineering, and automated incident response.
+End-to-end virtualized cybersecurity laboratory built on **Parrot OS 7** (KVM/QEMU) focusing on network traffic analysis, vulnerability reconnaissance, Linux server hardening, SIEM detection engineering, and SOAR automation.
 
 ## Lab Architecture
 - **Hypervisor & Host:** Lenovo ThinkPad T14s Gen 2 (Parrot OS 7, LUKS + Btrfs, KVM/QEMU, `virbr50` NAT bridge `10.10.50.0/24`)
@@ -13,3 +13,4 @@ End-to-end virtualized cybersecurity laboratory built on **Parrot OS 7** (KVM/QE
 2. **[Lab 02: SIEM Telemetry, SSH Brute-Force Detection & Automated Active Response (SOAR)](./02-siem-detection-active-response/README.md)** — Wazuh `414.11` deployment, MITRE ATT&CK `T1110` SSH brute-force correlation (Rule `5763`, Level 10), and real-time `firewall-drop` containment (Rule `651`).
 3. **[Lab 03: File Integrity Monitoring (FIM) & Web Application Attack Detection](./03-fim-web-attack-detection/README.md)** — Inotify real-time FIM (Rules `550`, `553`) and Apache2 log correlation for SQL injection & path traversal (Rules `31104`, `31106`).
 4. **[Lab 04: Custom Wazuh Decoders, Detection Engineering & MITRE ATT&CK Mapping](./04-custom-decoders-detection-rules/README.md)** — Custom XML decoders and frequency correlation rules (`100101`, `100102`) for custom application logs with automated SOAR response (Rule `651`).
+5. **[Lab 05: Python SOC Automation & Wazuh REST API Incident Reporting](./05-python-soc-automation/README.md)** — JWT authentication and automated telemetry/incident report generation via Wazuh REST API in Python.
